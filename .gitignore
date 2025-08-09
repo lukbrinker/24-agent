@@ -1,0 +1,14 @@
+# Node / TypeScript
+node_modules/
+dist/
+coverage/
+.DS_Store
+
+# Playwright
+/playwright-report/
+/test-results/
+/.cache/
+/.pnpm-store/
+/.vscode/
+
+
